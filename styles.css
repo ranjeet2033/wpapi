@@ -595,6 +595,16 @@ h2 {
     padding-inline: 16px;
   }
 
+  .brand {
+    gap: 8px;
+    font-size: 18px;
+  }
+
+  .brand img {
+    width: 32px;
+    height: 32px;
+  }
+
   .hero {
     padding-block: 34px;
   }

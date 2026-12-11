@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://openwa.foundida.store/sitemap.xml
+Sitemap: https://foundida.store/sitemap.xml
