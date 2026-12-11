@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Hosted WhatsApp API Setup Checklist | OpenWA</title>
+  <meta name="description" content="Plan a self-hosted WhatsApp API deployment. Choose the right integration, prepare your VPS and test sessions, webhooks and client access before launch." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://foundida.store/self-hosted-whatsapp-api-guide.html" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="96x96" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="OpenWA by Foundida" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:title" content="Self-Hosted WhatsApp API Setup Checklist | OpenWA" />
+  <meta property="og:description" content="Choose the right WhatsApp integration, prepare your VPS and test sessions, webhooks and client access before launch." />
+  <meta property="og:url" content="https://foundida.store/self-hosted-whatsapp-api-guide.html" />
+  <meta property="og:image" content="https://foundida.store/assets/mobile-inbox.jpg" />
+  <meta property="og:image:width" content="1344" />
+  <meta property="og:image:height" content="756" />
+  <meta property="og:image:alt" content="Illustrations of WhatsApp device pairing, a shared inbox and a chatbot workflow" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "A self-hosted WhatsApp API setup checklist",
+    "description": "A deployment checklist for choosing the right WhatsApp integration and testing your server, sessions, webhooks and client access.",
+    "image": "https://foundida.store/assets/mobile-inbox.jpg",
+    "author": {
+      "@type": "Organization",
+      "name": "OpenWA by Foundida",
+      "url": "https://foundida.store/"
+    },
+    "inLanguage": "en-IN",
+    "mainEntityOfPage": "https://foundida.store/self-hosted-whatsapp-api-guide.html"
+  }
+  </script>
+
+  <link rel="preload" href="assets/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <img src="assets/favicon.png" width="36" height="36" alt="" />
+        <span>Open<span class="accent">WA</span></span>
+      </a>
+      <a href="./#pricing" class="btn btn-dark btn-sm">Pricing</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <article>
+      <header class="hero guide-hero">
+        <div class="container guide-content">
+          <p class="eyebrow">OpenWA by Foundida</p>
+          <h1>A self-hosted WhatsApp API setup checklist</h1>
+          <p class="hero-sub">Get one number, one workflow and one team working reliably before you move client accounts. Use this checklist to choose an integration, plan hosting and test the first deployment.</p>
+        </div>
+      </header>
+
+      <div class="container guide-content guide-body">
+        <section>
+          <h2>Choose the WhatsApp connection your team needs</h2>
+          <p>OpenWA’s gateway connects through Baileys, an unofficial WhatsApp Web library. Link a test account with a QR or pairing code and check how your team handles a disconnected session. WhatsApp controls access to the service, so evaluate the impact of an interrupted connection before you use a primary support number. <a href="https://github.com/WhiskeySockets/Baileys">Baileys project documentation</a></p>
+          <p>If your customers or organisation require an official integration, evaluate Meta’s Cloud API first. Read the onboarding requirements and check how templates, pricing and phone-number setup affect the use cases you need to support. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform">Meta’s Cloud API documentation</a></p>
+        </section>
+
+        <section>
+          <h2>Prepare the server and estimate the cost</h2>
+          <p>Choose a Linux VPS and use the supported runtime and database versions in the documentation for your OpenWA release. Point a domain at the deployment, enable HTTPS and give each environment separate API keys. Back up the database and session state according to that release’s setup guide, then verify that you can restore a backup.</p>
+          <p>Work out your monthly operating cost before you set a price for clients. Include the server, backups, domain renewal and maintenance. Add payment gateway transaction fees if you bill through the platform and AI usage charges if you connect a model provider.</p>
+        </section>
+
+        <section>
+          <h2>Test one customer journey from start to finish</h2>
+          <ol>
+            <li>Pair a test number your team controls. Send it a message from another test account and confirm it lands in the correct inbox.</li>
+            <li>Assign the conversation to an agent, reply from the inbox and confirm the reply reaches the test account.</li>
+            <li>Trigger an order update from your test store through the REST API. Confirm that your webhook receiver records the reply and delivery events you need.</li>
+            <li>Restart the test deployment and check that incoming messages resume. Run the same order event twice to make sure your store integration avoids sending duplicate updates.</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>Check client access and consent before onboarding</h2>
+          <p>Create two test client workspaces. Sign in with each role and confirm that an agent can access only the numbers, contacts and conversation history assigned to their workspace. If you use the subscription tools, test upgrades and plan limits using your payment provider’s test environment.</p>
+          <p>Before a campaign, verify that contacts agreed to receive the kind of update you plan to send. Test opt-out on your own number and confirm that both the inbox operator and your integrations can see the change. <a href="https://whatsappbusiness.com/policy/">WhatsApp Business Messaging Policy</a></p>
+        </section>
+
+        <section class="hero-callout">
+          <h2>Compare the OpenWA plans</h2>
+          <p>Choose between the single-brand source-code license and the agency plan with VPS setup assistance.</p>
+          <a class="btn btn-dark btn-sm" href="./#pricing">View OpenWA pricing</a>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>OpenWA by Foundida</strong> · Self-hosted WhatsApp automation and CRM</p>
+      <a href="./">OpenWA home</a>
+    </div>
+  </footer>
+</body>
+</html>
