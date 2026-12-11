@@ -642,6 +642,51 @@ h2 {
     width: calc(100% - 32px);
     padding-block: 24px;
   }
+
+  .footer {
+    padding-bottom: 76px;
+  }
+
+  .wa-float {
+    right: 14px;
+    bottom: 14px;
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+}
+
+.btn-outline-dark {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.btn-outline-dark:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 99;
+  background: #25d366;
+  color: #ffffff;
+  border-radius: 9999px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.38);
+  text-decoration: none;
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.wa-float:hover {
+  background: #1ebe5d;
+  transform: translateY(-2px);
 }
 
 @media (prefers-reduced-motion: reduce) {
