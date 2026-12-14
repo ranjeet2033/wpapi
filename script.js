@@ -24,3 +24,32 @@ if (menuButton && navigation) {
     }
   });
 }
+
+document.addEventListener('click', (event) => {
+  const copyBtn = event.target.closest('[data-copy]');
+  if (!copyBtn) return;
+  const text = copyBtn.getAttribute('data-copy');
+  if (!text) return;
+
+  const done = () => {
+    const orig = copyBtn.textContent;
+    copyBtn.textContent = 'Copied ✓';
+    copyBtn.classList.add('copied');
+    setTimeout(() => {
+      copyBtn.textContent = orig;
+      copyBtn.classList.remove('copied');
+    }, 1500);
+  };
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(() => {});
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    done();
+  }
+});
